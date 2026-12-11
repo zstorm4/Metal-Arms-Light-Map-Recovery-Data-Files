@@ -3,11 +3,11 @@
 #! from the designers' source .wld and .aid (unpasm lmdata)
 #! aid light_map_skylight_detail=1
 #! aid light_map_skylight_horiz_red=159
-#! aid light_map_skylight_horiz_green=184
-#! aid light_map_skylight_horiz_blue=78
-#! aid light_map_skylight_zenith_red=43
-#! aid light_map_skylight_zenith_green=66
-#! aid light_map_skylight_zenith_blue=122
+#! aid light_map_skylight_horiz_green=196
+#! aid light_map_skylight_horiz_blue=184
+#! aid light_map_skylight_zenith_red=49
+#! aid light_map_skylight_zenith_green=63
+#! aid light_map_skylight_zenith_blue=98
 #! aid light_map_skylight_intens=1
 #! clear vol01:024 temh_dr2
 #! clear vol01:030 temh_winf04
