@@ -2,13 +2,13 @@
 #! sha256 B50A5A10ACDF0E9950F5F1239E1D454E633D8E0F4C4775F07A5A36AFA0B5E237
 #! from lights fitted to retail's lightmaps and refined in pasm bakes
 #! aid light_map_skylight_detail=1
-#! aid light_map_skylight_horiz_red=143
-#! aid light_map_skylight_horiz_green=91
-#! aid light_map_skylight_horiz_blue=68
-#! aid light_map_skylight_zenith_red=242
-#! aid light_map_skylight_zenith_green=160
-#! aid light_map_skylight_zenith_blue=110
-#! aid light_map_skylight_intens=0.945
+#! aid light_map_skylight_horiz_red=135
+#! aid light_map_skylight_horiz_green=120
+#! aid light_map_skylight_horiz_blue=73
+#! aid light_map_skylight_zenith_red=216
+#! aid light_map_skylight_zenith_green=135
+#! aid light_map_skylight_zenith_blue=98
+#! aid light_map_skylight_intens=1
 #! clear vol01:028 tewrflrb_02
 #! clear vol05:014 tewrflrb_02
 #! clear vol11:019 te01_dril06
