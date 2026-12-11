@@ -1,0 +1,2 @@
+# <texture>,<r>,<g>,<b>: the colour `textures` writes into the mask's top-left texel (alpha kept), the one pasm's lightmapper reads, where retail's lightmaps show light passing in another colour than the master's texel gives. Program.cs _LmTexel.
+tess_glas03,255,255,255
