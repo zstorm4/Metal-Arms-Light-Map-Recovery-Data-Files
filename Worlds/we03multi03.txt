@@ -12,6 +12,7 @@
 #! clear vol03:016 temhstripe1
 #! clear vol15:011 temhstripe1
 #! apetris -vertrad vol01 7 15,23 0,0,0=0,0,0 -split 16 -normalsup
+#! turnfold
 lmfit001 2 0 0 0 -0.33367 -0.738 -0.58653 0 1 0.6902 0.5014 0.76897
 lmfit002 2 0 0 0 0.7439 -0.45908 0.48565 0 0.1724 1 0.7221 0.00255
 lmambient 3 0 0 0 0 0 0 0 0.282352954 0.274509817 0.250980407 1
