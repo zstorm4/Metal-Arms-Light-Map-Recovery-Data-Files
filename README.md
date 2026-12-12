@@ -15,6 +15,7 @@ runtime, and it is shared with other projects.
 | `Tables/lmpass.csv` | meshes retail's bake let light through, and the mask copy that does it |
 | `Tables/lmtexel.csv` | the colour of a mask texture's top-left texel, the one texel pasm's lightmapper reads |
 | `Tables/standins.csv` | placed meshes the master lacks, written as the mesh the game draws there |
+| `Tables/blenderlayout.csv` | an alternate folder tree for the textures, for a Blender project (unpasm `--layout blender`) |
 
 `FORMAT.txt` describes every line type, where each file came from, and the whole pipeline.
 

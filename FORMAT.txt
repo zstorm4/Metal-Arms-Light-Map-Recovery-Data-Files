@@ -356,3 +356,6 @@ Tables\
                    texel pasm's lightmapper reads from a mask (its colour tints the light passing through).
   standins.csv     "<placed mesh>,<mesh the game draws> [...]": meshes a world places that the master lacks,
                    written as the mesh the game draws there, so the bake has them.
+  blenderlayout.csv "<file name>,<folder>": the same format as pasmlayout.csv, an alternate tree for the
+                   textures (a Blender project's). unpasm uses it with --layout blender; files it does not name go
+                   where unpasm puts them without a layout.
