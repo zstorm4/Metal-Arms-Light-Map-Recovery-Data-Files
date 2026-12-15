@@ -11,7 +11,6 @@
 #! aid light_map_skylight_intens=1
 #! clear vol01:028 tewrflrb_02
 #! clear vol05:014 tewrflrb_02
-#! clear vol11:019 te01_dril06
 #! clear vol11:023 tewrflrb_02
 #! clear vol13:019 tewrflrb_02
 #! clear obj024 go01tcard01
