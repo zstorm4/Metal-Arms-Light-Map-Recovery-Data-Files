@@ -11,6 +11,7 @@ runtime, and it is shared with other projects.
 | Folder | What |
 |---|---|
 | `Worlds/<world>.txt` | one file per world: 44 campaign worlds and 14 multiplayer worlds (`we01`-`we15`) |
+| `Worlds/E3/<world>.txt` | the same for the two levels of the E3 2003 Xbox master (`wfhu_droid`: the retail level's lights; `we_e3_01`: the ambient floor only) |
 | `Tables/pasmlayout.csv` | the folder of pasm's local folder each decompiled file goes to |
 | `Tables/lmpass.csv` | meshes retail's bake let light through, and the mask copy that does it |
 | `Tables/lmtexel.csv` | the colour of a mask texture's top-left texel, the one texel pasm's lightmapper reads |

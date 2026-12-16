@@ -1,0 +1,4 @@
+# we_e3_01: floor 24/24/16; sky h 0/0/0 z 0/0/0
+#! sha256 3AF3C8BF573C86892E9A630BF430F0D07C7ACE9E4DB05AE961EF86C8B8AF1B93
+#! from the E3 master: the floor only (45% of its lightmap samples are exactly 24/24/16); its lightmap-only lamps are not recovered, 12/16
+#! nofold lm
