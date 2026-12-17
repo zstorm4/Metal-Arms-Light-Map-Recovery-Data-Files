@@ -17,6 +17,7 @@ runtime, and it is shared with other projects.
 | `Tables/lmtexel.csv` | the colour of a mask texture's top-left texel, the one texel pasm's lightmapper reads |
 | `Tables/standins.csv` | placed meshes the master lacks, written as the mesh the game draws there |
 | `Tables/blenderlayout.csv` | an alternate folder tree for the textures, for a Blender project (unpasm `--layout blender`) |
+| `Animations/retail_xbox.txt` | not lightmaps: what unpasm's search found for each of the retail Xbox master's 588 animations, so that it can rebuild 546 of them as 30 fps sources without searching |
 
 `FORMAT.txt` describes every line type, where each file came from, and the whole pipeline.
 
