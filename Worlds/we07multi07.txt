@@ -4,12 +4,12 @@
 #! orderwind
 #! from lights fitted to retail's lightmaps and refined in pasm bakes
 #! aid light_map_skylight_detail=1
-#! aid light_map_skylight_horiz_red=197
-#! aid light_map_skylight_horiz_green=159
-#! aid light_map_skylight_horiz_blue=90
-#! aid light_map_skylight_zenith_red=151
-#! aid light_map_skylight_zenith_green=147
-#! aid light_map_skylight_zenith_blue=228
+#! aid light_map_skylight_horiz_red=196
+#! aid light_map_skylight_horiz_green=164
+#! aid light_map_skylight_horiz_blue=96
+#! aid light_map_skylight_zenith_red=149
+#! aid light_map_skylight_zenith_green=145
+#! aid light_map_skylight_zenith_blue=223
 #! aid light_map_skylight_intens=1
 #! clear vol01:005 tecr_wall06
 #! clear vol01:030 tecr_grph01
