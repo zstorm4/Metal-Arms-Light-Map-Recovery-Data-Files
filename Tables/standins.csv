@@ -1,1 +1,6 @@
 grmrratnd00,GRMRRata_00 grmrturret1@AttachPoint_Turret -lights
+grmrratnd00,GRMRRata_00 grmrturret1@AttachPoint_Turret -lights,-nohull -tris:1817 -colours:-9
+gosr_door2,gosr_door1,-cut -tris:208 -colours
+gormpmain1,gormpmain1,-tris:24 -colours
+gp_plife01,gf_life,-solid:18:0.5:0.7:0.12:0.87:0.25:0.87:0.45:0.75:0.5:0.75:2:0.87:2.1:0.87:2.3:0.7:2.4
+gp_grenade1,GWDMgrenade,-solid:8:0.5:1.1:-1.14:1.3:-0.9:1.3:0.9:1.1:1.14
