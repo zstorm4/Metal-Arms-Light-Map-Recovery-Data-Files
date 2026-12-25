@@ -1,0 +1,6 @@
+base b642248d695a0b50ff8b4b95877d7919f2a8f7b6
+out 5f9f2c950d75dfcf27c9ef57c88576d6ebea4b6c
+right 1 0 0
+seg 0
+mtl 0
+tri 12-13 11 14-15 0-2 9-6 10 16-19 3-5

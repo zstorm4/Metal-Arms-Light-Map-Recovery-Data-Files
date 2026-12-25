@@ -1,0 +1,6 @@
+base e1f7cf71e0e4b5f0cbeb1e37988f2e212b0bd9b6
+out e1f7cf71e0e4b5f0cbeb1e37988f2e212b0bd9b6
+right 0 0 0
+seg 0
+mtl 0
+tri 0-3

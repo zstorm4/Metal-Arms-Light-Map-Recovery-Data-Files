@@ -1,0 +1,8 @@
+base 0096a66cdae9a67b6292878bef8fb81b382f1510
+out 0096a66cdae9a67b6292878bef8fb81b382f1510
+right 0 0 0
+seg 0
+mtl 0
+tri 0-55
+mtl 1
+tri 56-111

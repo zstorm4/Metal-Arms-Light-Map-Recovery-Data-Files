@@ -1,0 +1,6 @@
+base b790ce156abfc874ded03d8ae0df757a9ff7a2ea
+out b790ce156abfc874ded03d8ae0df757a9ff7a2ea
+right 0 0 0
+seg 0
+mtl 0
+tri 0-5

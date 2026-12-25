@@ -1,0 +1,8 @@
+base f20492eaa1775c342167e954ff44f0edf6095986
+out f20492eaa1775c342167e954ff44f0edf6095986
+right 1 1 0
+seg 0
+mtl 0
+tri 0-31
+mtl 1
+tri 32-47

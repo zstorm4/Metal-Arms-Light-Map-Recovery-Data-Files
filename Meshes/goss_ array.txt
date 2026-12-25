@@ -1,0 +1,16 @@
+base 60fda005517110599e5b6c255a2f107cfe7fcf75
+out 60fda005517110599e5b6c255a2f107cfe7fcf75
+right 4 0 0
+seg 0
+mtl 0
+tri 0-35
+mtl 1
+tri 36-59
+mtl 2
+tri 60-65
+mtl 3
+tri 66-81
+mtl 4
+tri 82-105
+mtl 5
+tri 106-121

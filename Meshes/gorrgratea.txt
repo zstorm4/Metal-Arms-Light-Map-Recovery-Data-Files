@@ -1,0 +1,6 @@
+base d8602decb847b628325ba41980eeccb0ca0b2302
+out d8602decb847b628325ba41980eeccb0ca0b2302
+right 0 0 0
+seg 0
+mtl 0
+tri 0-7

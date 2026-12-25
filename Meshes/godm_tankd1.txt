@@ -1,0 +1,16 @@
+base fb16ec9fabe0290a31074f633d24e074c283a23a
+out fb16ec9fabe0290a31074f633d24e074c283a23a
+right 0 2 0
+seg 0
+mtl 0
+tri 0-97
+mtl 1
+tri 98-121
+mtl 2
+tri 122-143
+mtl 3
+tri 144-249
+mtl 4
+tri 250-251
+mtl 5
+tri 252-255

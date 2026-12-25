@@ -1,0 +1,14 @@
+base b8e0e86331efa52fa1f7d2bcaa9bae98bac46c2c
+out b8e0e86331efa52fa1f7d2bcaa9bae98bac46c2c
+right 1 0 0
+seg 0
+mtl 0
+tri 0-7
+mtl 1
+tri 8-79
+mtl 2
+tri 80-119
+mtl 3
+tri 120-135
+mtl 4
+tri 136-151

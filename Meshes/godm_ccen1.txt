@@ -1,0 +1,24 @@
+base 6b1e1d024c4a1ae0a7b6920b1fd3c67cd146efd5
+out 67d1def36baa93c99b8e06a1c6a34269d18b89ec
+right 4 5 0
+seg 0
+mtl 0
+tri 0-53
+mtl 1
+tri 54-55
+mtl 2
+tri 104-105 96-99 60-59 61-70 58 56-57 71-82 85-86 100-103 94-95 87-92 84 93 83
+mtl 3
+tri 106-125
+mtl 4
+tri 126-133
+mtl 5
+tri 134-137
+mtl 6
+tri 138-139
+mtl 7
+tri 140-153
+mtl 8
+tri 154-157
+mtl 9
+tri 158-169

@@ -1,0 +1,6 @@
+base cd9003ff1b65d89823e7efb2fd44129457b94403
+out cd9003ff1b65d89823e7efb2fd44129457b94403
+right 0 1 0
+seg 0
+mtl 0
+tri 0-4

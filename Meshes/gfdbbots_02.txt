@@ -1,0 +1,10 @@
+base cd11e51885c8043c05ae84b15ac605954c52ead1
+out cd11e51885c8043c05ae84b15ac605954c52ead1
+right 0 3 0
+seg 0
+mtl 0
+tri 0-9
+mtl 1
+tri 10-12
+mtl 2
+tri 13-15

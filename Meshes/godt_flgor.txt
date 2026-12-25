@@ -1,0 +1,8 @@
+base 57163fc3f13061ef5d83abb8ccfa650d6950b4b8
+out 6dfc4b890d736e9a75707263c563a1a551ca17b7
+right 0 0 2
+seg 0
+mtl 0
+tri 0-1
+f 4 -1*4 1*4
+f 5 -1*4 1*4

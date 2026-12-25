@@ -1,0 +1,14 @@
+base 0882ec48747fbe4729b717c4b418e8ac71517b79
+out 0882ec48747fbe4729b717c4b418e8ac71517b79
+right 0 0 0
+seg 0
+mtl 0
+tri 0-5
+mtl 1
+tri 6-23
+mtl 2
+tri 24-29
+mtl 3
+tri 30-35
+mtl 4
+tri 36-105

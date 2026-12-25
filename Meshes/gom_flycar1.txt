@@ -1,0 +1,18 @@
+base 1495bbb73fbeb3569b5791cdb3a2b8593bec8a97
+out f4951d058a5e8f4d0701d0d4238f8eb529db33a7
+right 2 3 0
+seg 0
+mtl 0
+tri 0-8
+mtl 1
+tri 9-13
+mtl 2
+tri 14-19
+mtl 3
+tri 20-23
+mtl 4
+tri 24-25 27-26 29-28 31-30 33-32 35-34 37-36 39-38 41-40 43-42 45-44 47-46 49-48
+mtl 5
+tri 56-61 51-50 52 54-55 53
+mtl 6
+tri 62-63

@@ -1,0 +1,12 @@
+base db3698aadb1140c390f21ab317600cac3ea27294
+out db3698aadb1140c390f21ab317600cac3ea27294
+right 0 2 0
+seg 0
+mtl 0
+tri 0-1
+mtl 1
+tri 2-3
+mtl 2
+tri 4-5
+mtl 3
+tri 6-11

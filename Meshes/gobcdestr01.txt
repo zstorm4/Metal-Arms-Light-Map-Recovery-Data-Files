@@ -1,0 +1,6 @@
+base fda5d3a477987993ff439d0253fe41bd810567b9
+out fda5d3a477987993ff439d0253fe41bd810567b9
+right 0 0 0
+seg 0
+mtl 0
+tri 0-11

@@ -1,0 +1,13 @@
+base 4562390fd68bf58fd127d08fe3bc9045fae937f7
+out 12abb51964dc322294a3e38362b327e9cb1c1ae3
+right 1 2 2
+seg 0
+mtl 0
+tri 0-15
+mtl 1
+tri 16-17
+mtl 2
+tri 18-19
+f 3 0*4 1*4 0*4 -1*4
+f 4 -1*32 1*4 -1*4
+f 5 1*4 0*4 -1*4

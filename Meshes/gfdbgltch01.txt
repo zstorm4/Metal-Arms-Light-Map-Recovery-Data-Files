@@ -1,0 +1,6 @@
+base e4afd7d1db036019ace7bc7513263287fdff0a5a
+out 572c50d7ac5fb3d8e05c7a0fd67f7e20dda61248
+right 1 1 0
+seg 0
+mtl 0
+tri 6-15 2-0 3-5

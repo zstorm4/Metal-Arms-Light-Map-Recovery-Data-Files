@@ -1,0 +1,10 @@
+base 060ad04c83575666eb3281db45b2cec76db1ebf6
+out 8deb466b754a952f92907d2002c3f6edbf5cbce7
+right 0 1 0
+seg 0
+mtl 0
+tri 0-3
+mtl 1
+tri 4-11
+mtl 2
+tri 12-15
