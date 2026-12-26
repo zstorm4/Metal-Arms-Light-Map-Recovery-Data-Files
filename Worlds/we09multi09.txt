@@ -4,7 +4,7 @@
 #! aid light_map_skylight_detail=1
 #! aid light_map_skylight_horiz_red=0
 #! aid light_map_skylight_horiz_green=0
-#! aid light_map_skylight_horiz_blue=4
+#! aid light_map_skylight_horiz_blue=0
 #! aid light_map_skylight_zenith_red=0
 #! aid light_map_skylight_zenith_green=0
 #! aid light_map_skylight_zenith_blue=0
