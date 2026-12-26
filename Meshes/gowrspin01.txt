@@ -1,9 +1,9 @@
 base da1276fb59b2d0eceb0d028ad0f37bbe7defac11
-out 70c10b08184d7d3c0de6be5cbb061a3a7ed5e6a0
+out 8347633f94fc5e9f6c4c6c59ff2f600f41bcae8b
 right 0 0 2
 seg 0
-mtl 0
-tri 0-1
+mtl 0 290=0000 294=0000 298=0000 1602=0000 1606=0000 1610=0000
+tri 0 1/2/3
 f 3 0*2 1*2
 f 4 1*4
 f 5 -1*4
