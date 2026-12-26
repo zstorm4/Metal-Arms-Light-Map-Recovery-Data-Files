@@ -2,12 +2,12 @@
 #! sha256 38F787B5C8827BE1BC8484E628EB7D51C85A21EF8A5ED6FE14D4C725A3B65933
 #! from the designers' source .wld and .aid (unpasm lmdata)
 #! aid light_map_skylight_detail=1
-#! aid light_map_skylight_horiz_red=159
-#! aid light_map_skylight_horiz_green=196
-#! aid light_map_skylight_horiz_blue=184
+#! aid light_map_skylight_horiz_red=158
+#! aid light_map_skylight_horiz_green=197
+#! aid light_map_skylight_horiz_blue=187
 #! aid light_map_skylight_zenith_red=49
 #! aid light_map_skylight_zenith_green=63
-#! aid light_map_skylight_zenith_blue=98
+#! aid light_map_skylight_zenith_blue=97
 #! aid light_map_skylight_intens=1
 #! clear vol01:024 temh_dr2
 #! clear vol01:030 temh_winf04
