@@ -13,7 +13,7 @@ tecr_art_03,,,,9
 tecr_cbl01,,,,214
 tecr_grim01,,,,225
 tecr_rflr01,,,,225
-tecr_rwal03,,,,226
+tecr_rwal03,,,,225
 tecr_wall02,,,,229
 tecr_wall06,,,,21
 tecr_wall10,,,,234
@@ -63,3 +63,4 @@ tom_jpad00,,,,232
 tom_modc14,,,,38
 trzzboss_04,,,,13
 tom_modc02,,,,225
+tecr_wall03,,,,105
