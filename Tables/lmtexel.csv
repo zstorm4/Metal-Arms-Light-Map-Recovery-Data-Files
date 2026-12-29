@@ -30,7 +30,7 @@ temc_bub01,,,,130
 temc_neon01,,,,82
 temh_grph01,,,,15
 temh_tfenc,,,,225
-temh_trash1,,,,115
+temh_trash1,,,,113
 temhgrime01,,,,169
 ter_tile01,,,,86
 terr_bub01,,,,130
@@ -67,3 +67,6 @@ tecr_wall03,,,,105
 tess_gril01,,,,214
 tewf_cables,,,,225
 trdggltch00,,,,20
+tens_mesh,,,,215
+tewc_grid4,,,,225
+tewj_glas01,,,,82
