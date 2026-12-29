@@ -11,12 +11,12 @@
 #! clear vol06:011 tewrstain01
 #! clear vol07:033 tewrstain02
 #! clear vol07:034 tewrstain01
-#! clear obj059 gowr4light2
-#! clear obj067 gowr4light2
-#! clear obj068 gowr4light2
-#! clear obj069 gowr4light2
-#! clear obj070 gowr4light2
-#! clear obj087 gowr4light2
+#! noblock obj059 gowr4light2
+#! noblock obj067 gowr4light2
+#! noblock obj068 gowr4light2
+#! noblock obj069 gowr4light2
+#! noblock obj070 gowr4light2
+#! noblock obj087 gowr4light2
 wedgeLight*only 1 -884.116455 -22.41956 -810.4834 0 0 0 406 0.6901961 1 1 1
 wedgeLight*only 1 -1029.10254 -22.3330116 -840.631 0 0 0 329 0.6901961 1 1 1
 chambrLite*only 1 -927.858337 -74.92918 -802.4064 0 0 0 67.2000046 1 0.9686275 0.6392157 0.8

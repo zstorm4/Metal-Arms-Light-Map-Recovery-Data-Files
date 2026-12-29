@@ -28,7 +28,7 @@ temc_beam3,,,,1
 temc_blue01,,,,115
 temc_bub01,,,,130
 temc_neon01,,,,82
-temh_grph01,,,,16
+temh_grph01,,,,15
 temh_tfenc,,,,225
 temh_trash1,,,,115
 temhgrime01,,,,169
@@ -65,3 +65,5 @@ trzzboss_04,,,,13
 tom_modc02,,,,225
 tecr_wall03,,,,105
 tess_gril01,,,,214
+tewf_cables,,,,225
+trdggltch00,,,,20
