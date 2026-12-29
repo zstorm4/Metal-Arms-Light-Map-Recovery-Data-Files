@@ -48,7 +48,7 @@ tewf_mesh,,,,203
 tewf_met02,,,,225
 tewj_cables,,,,225
 tewj_tile07,,,,218
-tewk_cable1,,,,224
+tewk_cable1,,,,225
 tewk_glas1,,,,225
 tewk_grid2,,,,225
 tewk_grid3,,,,225
@@ -70,3 +70,6 @@ trdggltch00,,,,20
 tens_mesh,,,,215
 tewc_grid4,,,,225
 tewj_glas01,,,,82
+tom_shut24,,,,52
+tewk_rail1,,,,227
+tessgrime01,,,,191
