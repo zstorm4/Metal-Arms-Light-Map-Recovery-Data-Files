@@ -1,6 +1,7 @@
 # wemccity_05: floor 0/0/0; sky h 0/0/0 z 0/0/0
 #! sha256 35F3A55C3C34961FEBBF0106E91A6B9246976BDDE6653CC4D41529AABCA7DFAA
 #! from the designers' source .wld and .aid (unpasm lmdata)
+#! light 2 0.45288005 -0.73800385 -0.5002497 dir=0.452879995,-0.73800385,-0.500249624
 #! clear vol00:016 tecr_wall06
 #! clear vol00:027 temh_shut01
 #! clear vol00:040 tecr_glas01
