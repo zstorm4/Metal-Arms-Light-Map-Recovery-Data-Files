@@ -199,7 +199,6 @@ Fill*onlylm01 1 -101.25354 26.0641556 -50.79249 0 0 0 420 1 1 0.92549026 0.5
 #! noblock obj025 d_chunk06
 #! noblock obj026 d_chunk05
 #! noblock obj028 d_chunk03
-#! noblock obj090 gwdmdetpack
 #! noblock obj232 gowrpanl04a
 #! noblock obj237 gowrpanl01a
 #! noblock obj233 gowrpanl04a
@@ -216,16 +215,13 @@ Fill*onlylm01 1 -101.25354 26.0641556 -50.79249 0 0 0 420 1 1 0.92549026 0.5
 #! noblock obj062 gowrpanl03a
 #! noblock obj067 gowrpanl02a
 #! noblock obj077 gowrpanl03a
-#! noblock obj072 gowrlcd4b
 #! noblock obj244 gom_modc_70
 #! noblock obj019 d_chunk12
 #! noblock obj027 d_chunk04
 #! noblock obj022 d_chunk09
 #! noblock obj073 gowrpanl02a
 #! noblock obj074 gowrpanl03a
-#! noblock obj076 gowrlcd4b
 #! noblock obj081 gowrpanl02a
-#! noblock obj082 gowrlcd4b
 #! noblock obj083 gowrpanl03a
 #! noblock obj087 gowrpanl02a
 #! noblock obj192 gom_modc_70

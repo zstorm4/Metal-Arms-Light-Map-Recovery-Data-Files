@@ -1,0 +1,77 @@
+# gosr_door2 (retail baked with it, the master no longer has it): the wall opening of Repair 1 it stands in, filled
+standin gosr_door2 212
+depth 1 0.39103
+depth 2 0.633471
+# the outline: the corners of the opening in the retail world, in the door's own frame (the nearest world corner to each); then the same shrunk about a point
+opening wesrrepair1 gosr_door2 A 8.3 10.0 B 7.3 7.7 C 7.3 5.4 D 5.6 4.1 E 3.5 0.0 F 4.2 16.7
+shrink 0.807999 0 7.31165 a A b B c C d D e E f F
+# (not in the master)
+point g 7.985972e-05 -0.002587318 h 0.0001423264 16.73144 i -3.51353e-05 1.401739 j 4.952401e-05 14.92284
+point p 3.564001 6.18243 q 3.563979 8.632192 m 0.0001075003 6.652614 n 0.0002163329 8.159105
+pointl e -2.822738 1.401745 f -3.361981 14.92284 r -2.367123 5.7786 s -2.367103 6.18243 t -2.36706 8.632192 u -2.366992 9.005177 v -0.9677377 5.462232 w -0.9676918 9.321542
+pointr e 2.822423 1.401745 f 3.361857 14.92285 r 2.36732 5.7786 s 2.367329 6.182428 t 2.367302 8.632192 u 2.367311 9.005178 v 0.9674929 5.462232 w 0.9674485 9.321539 b 5.86204 7.609453 p 3.567781 6.18243 q 3.567767 8.632192
+colour 0.0117647061 0.00392156886 0
+seg Door1 0 2 left
+mtl 0.0 0 0
+face 30 f2-.u2-.u1- u1-.f1-.f2- t2-.s2-.s1- s1-.t1-.t2- s2+.t2+.t1+ t1+.s1+.s2+ e2+.r2+.r1+ r1+.e1+.e2+ r2-.e2-.e1- s1+.s1-.r1- e1-.r1-.r2- r1-.r1+.s1+ u2+.f2+.f1+ s2+.s1+.r1+ r1+.r2+.s2+ f1+.u1+.u2+ s1-.s2-.r2- t1-.t1+.u1+ u1+.u1-.t1- t2-.t1-.u1- u1-.u2-.t2- t1+.t2+.u2+ u2+.u1+.t1+ r2-.r1-.s1-
+mtl 0.1 0 0
+face 180 B2-.b2-.a2- a2-.A2-.B2- a2-.f2-.F2- F2-.A2-'.a2- D2-.d2-.c2- c2-.C2-.D2- c2-.b2-'.B2-' B2-'.C2-'.c2- E2-.e2-.d2-' d2-'.D2-'.E2- e2-'.E2-'.g2- j2-.h2-.F2-' F2-'.f2-'.j2- g2-.i2-.e2-'
+face 30 A2+.B2+.B2- B2-.A2-.A2+ F2+.A2+.A2- A2-.F2-.F2+ C2+.D2+.D2- D2-.C2-.C2+ B2+.C2+.C2- D2+.E2+.E2- E2-.D2-.D2+ E2+.g2+.g2- g2-.E2-.E2+ h2+.F2+.F2- F2-.h2-.h2+ u1+.w1+.w1- w1-.u1-.u1+ w1+.j1+.j1- j1-.w1-.w1+ i1+.v1+.v1- C2-.B2-.B2+ v1-.i1-.i1+ v1+.r1+.r1- r1-.v1-.v1+
+face 180 b2+.B2+.a2+ A2+.a2+.B2+ f2+.a2+.F2+ A2+'.F2+.a2+ d2+.D2+.c2+ C2+.c2+.D2+ b2+'.c2+.B2+' C2+'.B2+'.c2+ e2+.E2+.d2+ D2+.d2+.E2+ E2+'.e2+.g2+ h2+.j2+.F2+ i2+.g2+.e2+
+face 30 p1-.q1-.t1- t1-.s1-.p1-
+face 180 f2+.F2+.j2+
+face 30 q1+.p1+.s1+ s1+.t1+.q1+ p1+.p1-.s1- s1-.s1+.p1+ q1-.q1+.t1+ t1+.t1-.q1- p1-.p1+.q1+ q1+.q1-.p1-
+face 180 i2-'.g2-'.i2+' g2+'.i2+'.g2-' h2-'.j2-'.h2+' j2+'.h2+'.j2-'
+mtl 0.2 0 0
+face 30 j1-.f1-.u1-
+face 180 a2-.t2-.u2- t2-.a2-.b2-
+face 30 j1-.u1-.w1-
+face 180 f2-.a2-.u2- c2-.t2-.b2-
+face 30 r1-.e1-.i1-
+face 180 d2-.r2-.s2- s2-.c2-.d2-
+face 30 r1-.i1-.v1-
+face 180 r2-.d2-.e2- s2-.t2-.c2-
+face 30 f1+.j1+.u1+
+face 180 t2+.a2+.u2+ a2+.t2+.b2+
+face 30 u1+.j1+.w1+
+face 180 a2+.f2+.u2+ t2+.c2+.b2+
+face 30 e1+.r1+.i1+
+face 180 r2+.d2+.s2+ c2+.s2+.d2+
+face 30 i1+.r1+.v1+
+face 180 d2+.r2+.e2+
+face 30 j2-.f2-.f1- f1-.j1-.j2- i2+.e2+.e1+ e1+.i1+.i2+ e2-.i2-.i1- i1-.e1-.e2-
+face 180 t2+.s2+.c2+
+face 30 f2+.j2+.j1+ j1+.f1+.f2+
+seg Door2 0 3 right
+mtl 0.0 0 0
+face 30 u2-.f2-.f1- f1-.u1-.u2- s2-.t2-.t1- t1-.s1-.s2- t2+.s2+.s1+ s1+.t1+.t2+ r2+.e2+.e1+ e1+.r1+.r2+ e2-.r2-.r1- s1-.s1+.r1+ r1-.e1-.e2- r1+.r1-.s1- f2+.u2+.u1+ t1+.t1-.u1- u1+.f1+.f2+ s1+.s2+.r2+ u1-.u1+.t1+ t1-.t2-.u2- r2+.r1+.s1+ s2-.s1-.r1- u2-.u1-.t1- t2+.t1+.u1+ r1-.r2-.s2- u1+.u2+.t2+
+mtl 0.1 0 0
+face 30 j1-.w1-.u1-
+face 180 t2-.a2-.u2- a2-.t2-.b2- u2-.a2-.f2-
+face 30 f1-.j1-.u1-
+face 180 c2-.b2-.t2- d2-.c2-.s2- s2-.r2-.d2-
+face 30 r1-.i1-.e1-
+face 180 r2-.e2-.d2-
+face 30 i1-.r1-.v1-
+face 180 s2-.c2-.t2-
+face 30 w1+.j1+.u1+
+face 180 a2+.t2+.u2+ t2+.a2+.b2+ a2+.u2+.f2+
+face 30 j1+.f1+.u1+
+face 180 b2+.c2+.t2+ c2+.d2+.s2+ r2+.s2+.d2+
+face 30 i1+.r1+.e1+
+face 180 e2+.r2+.d2+
+face 30 r1+.i1+.v1+
+face 180 c2+.s2+.t2+
+face 30 f2-.j2-.j1- j1-.f1-.f2- e2+.i2+.i1+ i1+.e1+.e2+ i2-.e2-.e1- e1-.i1-.i2- j2+.f2+.f1+ f1+.j1+.j2+
+mtl 0.2 0 0
+face 180 a2-.A2-.F2- F2-.f2-.a2- a2-'.b2-.B2- B2-.A2-'.a2-' B2-.b2-.c2- c2-.C2-.B2- E2-.D2-.d2- d2-.e2-.E2- D2-'.C2-.c2- c2-.d2-'.D2-' g2-.E2-.e2- h2-.j2-.f2-' f2-'.F2-'.h2- g2-.e2-.i2-
+face 30 A2+.F2+.F2- F2-.A2-.A2+ B2+.A2+.A2- A2-.B2-.B2+ C2+.B2+'.B2-' B2-'.C2-.C2+ E2+.D2+.D2- D2-.E2-.E2+ D2+'.C2+.C2- C2-.D2-'.D2+' g2+.E2+.E2- E2-.g2-.g2+ j1+.w1+.w1- w1-.j1-.j1+ w1+.u1+.u1- u1-.w1-.w1+ F2+.h2+.h2- h2-.F2-.F2+ r1+.v1+.v1- v1-.r1-.r1+ v1+.i1+.i1- i1-.v1-.v1+
+face 180 A2+.a2+.F2+ f2+.F2+.a2+ b2+.a2+'.B2+ A2+'.B2+.a2+' b2+.B2+.c2+ C2+.c2+.B2+ D2+.E2+.d2+ e2+.d2+.E2+ C2+'.D2+'.c2+' d2+'.c2+'.D2+' E2+'.g2+.e2+' j2+.h2+.f2+' F2+'.f2+'.h2+ e2+'.g2+.i2+
+face 30 q1-.p1-.s1- s1-.t1-.q1- p1+.q1+.t1+ t1+.s1+.p1+ p1-.p1+.s1+ s1+.s1-.p1- q1+.q1-.t1- t1-.t1+.q1+ p1+.p1-.q1- q1-.q1+.p1+
+face 180 g2-'.i2-'.i2+' i2+'.g2+'.g2-' j2-'.h2-'.h2+' h2+'.j2+'.j2-'
+seg Door3 0 4 left
+mtl 0.0 0 0
+face 30 m1-.n1-.t1- t1-.s1-.m1- n1+.t1+.t1- t1-.n1-.n1+ s1+.m1+.m1- m1-.s1-.s1+ n1+.m1+.t1+ s1+.t1+.m1+ m1-.m1+.n1+ n1+.n1-.m1-
+seg Door4 0 5 right
+mtl 0.0 0 0
+face 30 m1-.t1-.n1- t1-.m1-.s1- t1+.n1+.n1- n1-.t1-.t1+ m1+.s1+.s1- s1-.m1-.m1+ t1+.m1+.n1+ m1+.t1+.s1+ m1+.m1-.n1- n1-.n1+.m1+
