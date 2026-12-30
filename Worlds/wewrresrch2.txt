@@ -1,4 +1,5 @@
 # wewrresrch2: floor 0/0/0; sky h 0/0/0 z 0/0/0
+#! lmlights first
 #! sha256 F0803B8B78EFE880788B945AD09B77ABB9669DBECF831DBE894AFFDC1FEB60E4
 #! from the designers' source .wld and .aid (unpasm lmdata)
 #! noblock obj034 gowrpanl06a
