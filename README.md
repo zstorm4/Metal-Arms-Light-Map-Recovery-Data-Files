@@ -13,6 +13,7 @@ runtime, and it is shared with other projects.
 | Folder | What |
 |---|---|
 | `Worlds/<world>.txt` | one file per world: 44 campaign worlds and 14 multiplayer worlds (`we01`-`we15`) |
+| `Worlds/we16multi16.txt` | the multiplayer level only the English, French and German GameCube discs have: its lights and the studio's source triangles, as differences from unpasm's decompile of the disc (needs unpasm v2026.12.31 or later; `unpasm --gc` adds it to an Xbox output) |
 | `Worlds/E3/<world>.txt` | the same for the two levels of the E3 2003 Xbox mst (`wfhu_droid`: the retail level's lights; `we_e3_01`: the ambient floor only) |
 | `Tables/pasmlayout.csv` | the folder of pasm's local folder each decompiled file goes to |
 | `Tables/lmpass.csv` | meshes retail's bake let light through, and the mask copy that does it |
