@@ -1,5 +1,5 @@
 RECOVERED LIGHTMAP DATA: the format of these files
-==========================================================
+==================================================
 
 What this folder is
 -------------------
@@ -11,22 +11,27 @@ master file keeps the geometry but drops much of what the bake read:
   - the art's vertex colours;
   - and more.
 unpasm's step 3 (worlds) decompiles each world from the master. It then puts that lost data back from
-Worlds\<world>.txt in this folder, so that pasm's bake of the decompiled source looks like retail's. Keep this folder
-beside unpasm.exe (or name another with --data <folder>).
+Worlds\<world>.txt in this repository, so that pasm's bake of the decompiled source looks like retail's. unpasm
+downloads this repository's newest commit at runtime into the "Recovered Data" folder beside unpasm.exe (or uses
+another folder named with --data <folder>; see unpasm's README, "The Recovered Data folder").
 
-  Worlds\<world>.txt   one file for each of the 58 worlds: 44 campaign worlds and 14 multiplayer worlds (we01-we15)
-  Tables\              four small tables the steps read (at the end of this file)
-  Animations\          what the animations' 30 fps rebuild found (at the end of this file); not lightmap data
-  Script Includes\     the script include library (at the end of this file)
-  README.txt           this file
+  Worlds\<world>.txt   one file for each of the 58 retail Xbox worlds: 44 campaign worlds and 14 multiplayer worlds
+                       (we01-we15), and we16multi16.txt, the multiplayer level only the English, French and German
+                       GameCube discs have (its own lines: "GameCube-only worlds" below)
+  Worlds\E3\           the two levels of the E3 2003 Xbox mst
+  Tables\              the small tables the steps read (at the end of this file)
+  Animations\          what the animations' 30 fps rebuild found (at the end of this file); optional
+  Meshes\              the object meshes' solved orders (at the end of this file); optional
+  FORMAT.txt           this file
+(The script include library unpasm also reads, Script Includes\, comes with unpasm itself, not from here.)
 
 Nothing in here is game data copied from the master: it is settings, light lists, triangle lists and small tables.
 
-This is the clean published copy. The development copy (Code\unpasm\Recovered\<world>.txt in the project) also
-holds the work notes: why each line is there, which pasm bakes proved it, and the scores. The published copy is made
-from it with Code\tools\clean_recovered.py, which keeps the header, the light lines and every "#! " line, in their
-order, and gives "#! from" a plain origin. unpasm reads no note but the header, so both copies give the same .wld and
-.aid byte for byte. The examples below show some notes from the development copy; the files here have none.
+These are the clean published copies. The project's development copies also hold the work notes: why each line is
+there, which pasm bakes proved it, and the scores. The published copy keeps the header, the light lines and every
+"#! " line, in their order, and gives "#! from" a plain origin. unpasm reads no note but the header, so both copies
+give the same .wld and .aid byte for byte. The examples below show some notes from the development copies; the files
+here have none.
 
 A world file is plain text. A line is one of:
   - a light line (no leading #): a lightmap-only light;
@@ -123,6 +128,9 @@ Lines marked [from X] are not in Town's file. They are borrowed from world X so 
   #! orderwind
       [from we14] Where a face and its back share corners, each takes the place of the compiled triangle that winds
       the same way. Without this line, the first one in the source takes the first place, whichever way it faces.
+  #! lmlights first
+      [from Research 2] The lightmap-only lights are written before the game's own. pasm adds a corner's lights up in
+      the file's order, and the last bit of the sum can turn on it. An unpasm before 12/29/26 does not know this line.
 
   #! turnfold
       Two-sided faces are kept by their front, where the compiled order shows which one is the front.
@@ -277,6 +285,10 @@ These are applied after the decompile, in file order, each through ApeTris.Run.
       Corners 1 and 2 swapped and normals negated.
   #! apetris -drop <segment> <m> <t,...>
       Triangles removed.
+  #! apetris -step <segment> <m> <t> <corner> <x|y|z> <n>
+      That corner's vertex moved n floats along the axis (n < 0: toward minus), for every triangle on it: a corner
+      pasm's own cut left one float short of the others on a vis cell's plane, so that pasm files the sliver in the
+      next volume. None in the shipped files.
   #! apetris -vertrad <segment> <m> <t,...>
       Triangles moved into a *vertrad copy of the material, with black colours.
   #! apetris -nolmblockbox <segment> <m> x0 x1 z0 z1 [y0 y1]
@@ -310,6 +322,30 @@ Applied in this order.
   #! uncut [oneseg|topo|v2|v3|samevol]
   #! uncutveto / uncutset / uncutkeep / uncutunits / uncutorder ...
       Cut pieces put back together (LmUncut.ApplyFrom, Uncut.cs; a 12/08 prototype). None in the shipped files.
+
+GameCube-only worlds (we16multi16)
+These lines are in we16multi16.txt only. Its "#! sha256" names the world's raw bytes in the GameCube mst (the disc's
+byte order), and every number is a difference from unpasm's own decompile of that world, so the file rebuilds nothing
+without the disc's mst. Read by Recovery.cs (the lines starting "#! gc", and "#! xbaid"); applied by GcGeo.cs, after
+the decompile and the lines above, as a new segment section of the .wld; added to an Xbox output by GcAdd.cs (--gc).
+  #! gcgeo <SHA-256>
+      The decompiled segment section the lines are keyed to. Another decompile (another unpasm): nothing is changed,
+      and unpasm says so.
+  #! gcseg <k>
+      The new segment takes decompiled segment k's name, skin and padding.
+  #! gcmtl <seg>.<mtl> [c9]
+      A material record copied from the decompile, in order; "c9" clears its slot 9 (the lightmap name).
+  #! gcv <k> [n<j>] <c>:<d> ...
+      A vertex: decompiled vertex k (its normal from vertex j), each column c of its 47 floats moved d float steps
+      (ordered bit patterns, so that 0.0 and -0.0 stay apart).
+  #! gctri <m> <i> ...
+      Material m's vertex indices, in order (several lines append).
+  #! gcneeds <file> ...
+      The files the world needs that an Xbox output does not have (its meshes, textures, level table and AI graph):
+      unpasm --gc copies them from the GameCube mst's output into the Xbox output, never replacing a file.
+  #! xbaid <key>=<value>
+      A setting for the world's .aid when it is added to an Xbox output (light_map_mbs=12: finer lightmaps than the
+      disc's). The GameCube output keeps the "#! aid" lines alone.
 
 
 THE WHOLE PIPELINE
@@ -355,11 +391,16 @@ Tables\
                    a copy of its mask texture, written where the lightmapper does not look; the game draws the same.
   lmtexel.csv      "<texture>,<r>,<g>,<b>": the colour written into a mask texture's top-left texel, the one
                    texel pasm's lightmapper reads from a mask (its colour tints the light passing through).
+  standinrecipes.csv  the same, for stand-ins built by a recipe from Meshes\standin_<placed mesh>.txt (its rows take the
+                   place of standins.csv's for the same mesh; an unpasm before 12/29/26 does not read it).
   standins.csv     "<placed mesh>,<mesh the game draws> [...]": meshes a world places that the master lacks,
                    written as the mesh the game draws there, so the bake has them.
-  blenderlayout.csv "<file name>,<folder>": the same format as pasmlayout.csv, an alternate tree for the
-                   textures (a Blender project's). unpasm uses it with --layout blender; files it does not name go
-                   where unpasm puts them without a layout.
+  blenderlayout.csv  "<file name>,<folder>", as pasmlayout.csv: the textures' folders in the tree of Vissova's Ape Library
+                   (Textures\..., one row a texture). Read only with --layout blender, in place of pasmlayout.csv:
+                   each texture it names goes to its folder; every other file goes where unpasm writes it with no
+                   layout (a texture to TGA\, a mesh to APE\, a world to Worlds\<world>\, another asset to its
+                   type's folder: CAM\, CSV\, ...). Such an output is not laid out for pasm. Without this file,
+                   --layout blender stops with an error that names it; nothing else needs it.
 
 
 Animations\
@@ -384,3 +425,22 @@ A line is used only for an animation with those compiled bytes (the name is for 
 it is kept only when unpasm's port of pasm compiles it back to those bytes: a wrong line costs time, never a wrong
 file. Without this folder, or for an animation with no line, unpasm searches for a limited number of steps.
 Lines starting with # are comments. `lmtools mtx30 <mst> -hints <file>` writes the lines.
+
+Meshes\
+-------
+Meshes\<mesh>.txt: what the mesh step's searches found for that mesh (its triangles' order and first corners, its
+materials' order, and by how many float steps its positions and normals differ from the plain transform's), so that they
+are put back in seconds instead of searched for in hours. Numbers of triangles and steps only, no value of the master.
+  base   the SHA-1 of the mesh as unpasm decompiles it with no search: another master, or another unpasm, and the
+         file is not used
+  out    the SHA-1 of the .ape it gives
+  right  how many display lists, material averages and spheres come out as compiled (checked again each time)
+Where any of the three fails, or without this folder, unpasm searches the mesh as before.
+`lmtools meshorders <mst> <APE folder> <Meshes folder>` writes the files from a full run's output; src\core\MeshOrders.cs
+describes the lines.
+
+Script Includes\
+----------------
+Not in this repository: it comes with unpasm (in its zip's Recovered Data\ folder). The Small include library (*.inc)
+the scripts are decompiled against. unpasm copies it to SMA\small_include in the output, where pasm's script compiler
+finds it. SOURCE.txt beside it says where it came from.
